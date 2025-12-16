@@ -1,0 +1,12 @@
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+textarea.input {
+  resize: vertical;
+  min-height: 100px;
+}
+

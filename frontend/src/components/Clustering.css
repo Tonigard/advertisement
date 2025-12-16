@@ -1,0 +1,41 @@
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.metric {
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.metric-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #666;
+}
+
+.metric-value {
+  display: block;
+  font-size: 24px;
+  color: #333;
+}
+
+.visualization {
+  margin-top: 30px;
+}
+
+.visualization-image {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.cluster-distribution {
+  margin-top: 30px;
+}
+
